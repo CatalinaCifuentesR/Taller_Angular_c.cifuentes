@@ -1,1 +1,62 @@
-/* You can add global styles to this file, and also import other style files */
+.header-tv {
+  background-color: #17a2b8;
+  padding: 8px;
+}
+
+.header-tv h3 {
+  margin: 0;
+  color: black;
+}
+
+/* Encabezado de la tabla (blanco) */
+table thead th {
+  background-color: white !important;
+  color: black;
+}
+
+/* Filas gris clarito */
+table tbody tr {
+  background-color: #f2f2f240 !important;
+}
+
+/* Hover opcional (queda bonito) */
+table tbody tr:hover {
+  background-color: #e6e6e6;
+  cursor: pointer;
+}
+
+/* ID en negrilla */
+.bold-id {
+  font-weight: bold;
+}
+tr {
+  cursor: pointer;
+}
+table thead th {
+  border: 1px solid #dee2e6;
+}
+
+/* Bordes también para el cuerpo (se vea consistente) */
+table tbody td {
+  border: 1px solid #dee2e6;
+}
+
+/* Evita que Bootstrap mezcle estilos raros */
+table {
+  border-collapse: collapse;
+}
+/* 🔥 ESTO ES LO QUE FALTABA */
+
+/* Forzar gris en cada celda (no en la fila) */
+table tbody td {
+  background-color: #f2f2f2 !important;
+}
+
+/* Hover también sobre celdas */
+table tbody tr:hover td {
+  background-color: #e6e6e6 !important;
+}
+.main-container {
+  margin-left: 40px;
+  margin-right: 40px;
+}

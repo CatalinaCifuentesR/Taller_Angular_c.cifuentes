@@ -1,0 +1,55 @@
+<div class="d-flex">
+
+  <div style="width:50%">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Channel</th>
+          <th>Seasons</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (s of series; track s) {
+          <tr (click)="selectSerie(s)">
+            <td class="bold-id">{{ s.id }}</td>
+            <td class="text-primary" style="cursor:pointer" (click)="selectSerie(s)">
+  {{ s.name }}
+</td>
+            <td>{{ s.channel }}</td>
+            <td>{{ s.seasons }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+
+    <p>
+      <b>Season Average: </b>
+      {{ seasonAverage }}
+    </p>
+  </div>
+
+  <div style="width:50%; margin-left:30px;">
+@if (selectedSerie) {
+  <div class="card mt-3" style="width: 100%; max-width: 400px;">
+
+    <img class="card-img-top" [src]="selectedSerie.poster">
+
+    <div class="card-body">
+      <h5 class="card-title">{{ selectedSerie.name }}</h5>
+
+      <div style="max-height: 150px; overflow-y: auto;">
+        <p class="card-text">
+          {{ selectedSerie.description }}
+        </p>
+      </div>
+
+      <a [href]="selectedSerie.webpage" target="_blank">
+        {{ selectedSerie.webpage }}
+      </a>
+    </div>
+
+  </div>
+}
